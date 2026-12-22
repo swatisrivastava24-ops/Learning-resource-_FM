@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI-assisted interactive Financial Management learning resource for BBA students.">
+  <title>AI Finance Learning Hub | BBA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="AI Finance Learning Hub home">
+      <span class="brand-mark">₹</span>
+      <span>AI Finance <b>Learning Hub</b></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#learn">Learn</a>
+      <a href="#tools">Calculators</a>
+      <a href="#practice">Practice</a>
+      <a href="#case">Case study</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">BBA · FINANCIAL MANAGEMENT</p>
+        <h1>Understand finance.<br><span>Make better decisions.</span></h1>
+        <p class="hero-text">An interactive learning space for concepts, calculations and business decisions. Learn at your pace, practise with instant feedback and connect finance theory to real-world situations.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#learn">Start learning <span>→</span></a>
+          <a class="btn secondary" href="#tools">Try a calculator</a>
+        </div>
+        <div class="hero-note"><span class="pulse"></span> Designed for active, student-centred learning</div>
+      </div>
+      <div class="hero-card">
+        <div class="card-top"><span>FINANCE SNAPSHOT</span><span class="dots">•••</span></div>
+        <div class="snapshot-label">Investment decision</div>
+        <div class="snapshot-value">₹5,00,000</div>
+        <div class="snapshot-sub">Illustrative project investment</div>
+        <div class="mini-chart" aria-label="Illustrative rising cash flow bars">
+          <i style="height:30%"></i><i style="height:46%"></i><i style="height:40%"></i><i style="height:68%"></i><i style="height:82%"></i><i style="height:100%"></i>
+        </div>
+        <div class="chart-foot"><span>Year 1</span><span>Year 6</span></div>
+        <div class="snapshot-bottom"><span class="check">✓</span> Learn · Calculate · Evaluate</div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Learning areas">
+      <div><strong>04</strong><span>Core learning units</span></div>
+      <div><strong>03</strong><span>Finance calculators</span></div>
+      <div><strong>10</strong><span>Practice questions</span></div>
+      <div><strong>01</strong><span>Applied business case</span></div>
+    </section>
+
+    <section class="section" id="learn">
+      <div class="section-heading">
+        <div><p class="eyebrow">BUILD YOUR FOUNDATION</p><h2>Explore the learning units</h2></div>
+        <p>Start with a concept, connect it to an example, then test your understanding.</p>
+      </div>
+      <div class="unit-grid">
+        <article class="unit-card">
+          <div class="unit-icon blue">↗</div><span class="unit-tag">UNIT 01</span>
+          <h3>Introduction to Financial Management</h3>
+          <p>Understand financial decisions, objectives and the role of a finance manager.</p>
+          <button class="text-btn" data-unit="intro">Explore unit <span>→</span></button>
+        </article>
+        <article class="unit-card">
+          <div class="unit-icon violet">◷</div><span class="unit-tag">UNIT 02</span>
+          <h3>Time Value of Money</h3>
+          <p>Learn why money available today is worth more than the same amount in the future.</p>
+          <button class="text-btn" data-unit="tvm">Explore unit <span>→</span></button>
+        </article>
+        <article class="unit-card">
+          <div class="unit-icon orange">⌁</div><span class="unit-tag">UNIT 03</span>
+          <h3>Capital Budgeting</h3>
+          <p>Evaluate long-term investment proposals using NPV, IRR and payback.</p>
+          <button class="text-btn" data-unit="capital">Explore unit <span>→</span></button>
+        </article>
+        <article class="unit-card">
+          <div class="unit-icon green">▥</div><span class="unit-tag">UNIT 04</span>
+          <h3>Financial Statement Analysis</h3>
+          <p>Use profitability, liquidity and turnover ratios to interpret business performance.</p>
+          <button class="text-btn" data-unit="ratios">Explore unit <span>→</span></button>
+        </article>
+      </div>
+      <div class="lesson-panel" id="lessonPanel" hidden>
+        <div class="lesson-head"><div><p class="eyebrow">LEARNING NOTE</p><h3 id="lessonTitle"></h3></div><button id="closeLesson" class="close-btn" aria-label="Close lesson">×</button></div>
+        <div id="lessonBody"></div>
+      </div>
+    </section>
+
+    <section class="section tinted" id="tools">
+      <div class="section-heading">
+        <div><p class="eyebrow">LEARN BY DOING</p><h2>Financial decision calculators</h2></div>
+        <p>Change the inputs and see how the result changes. Values are illustrative and for learning only.</p>
+      </div>
+      <div class="calculator-grid">
+        <article class="calc-card">
+          <div class="calc-title"><span class="unit-icon orange">₹</span><div><h3>Net Present Value (NPV)</h3><p>Discount future cash flows to today.</p></div></div>
+          <label>Initial investment (₹)<input type="number" id="investment" value="500000" min="0"></label>
+          <label>Annual cash inflow (₹)<input type="number" id="cashflow" value="150000" min="0"></label>
+          <div class="two-fields"><label>Project life (years)<input type="number" id="years" value="5" min="1" max="40"></label><label>Discount rate (%)<input type="number" id="rate" value="10" min="0" max="100" step="0.1"></label></div>
+          <button class="btn primary full" id="calcNpv">Calculate NPV</button>
+          <div class="result" id="npvResult" aria-live="polite">Your result will appear here.</div>
+          <p class="formula">NPV = Σ [Cash flow ÷ (1 + r)<sup>t</sup>] − Initial investment</p>
+        </article>
+        <article class="calc-card">
+          <div class="calc-title"><span class="unit-icon violet">%</span><div><h3>Return on Investment (ROI)</h3><p>Measure return relative to cost.</p></div></div>
+          <label>Net gain (₹)<input type="number" id="gain" value="120000" min="-1000000000"></label>
+          <label>Cost of investment (₹)<input type="number" id="cost" value="400000" min="0"></label>
+          <button class="btn primary full" id="calcRoi">Calculate ROI</button>
+          <div class="result" id="roiResult" aria-live="polite">Your result will appear here.</div>
+          <p class="formula">ROI = (Net gain ÷ Cost of investment) × 100</p>
+        </article>
+        <article class="calc-card">
+          <div class="calc-title"><span class="unit-icon green">↗</span><div><h3>Payback Period</h3><p>Estimate how quickly investment is recovered.</p></div></div>
+          <label>Initial investment (₹)<input type="number" id="pbInvestment" value="600000" min="0"></label>
+          <label>Annual cash inflow (₹)<input type="number" id="pbCashflow" value="150000" min="0"></label>
+          <button class="btn primary full" id="calcPayback">Calculate payback</button>
+          <div class="result" id="paybackResult" aria-live="polite">Your result will appear here.</div>
+          <p class="formula">Payback = Initial investment ÷ Annual cash inflow</p>
+        </article>
+      </div>
+      <p class="small-note">Teaching note: These simplified calculators assume equal annual cash inflows and no taxes, salvage value or working-capital changes. Discuss these assumptions before applying results to real decisions.</p>
+    </section>
+
+    <section class="section" id="practice">
+      <div class="section-heading">
+        <div><p class="eyebrow">CHECK YOUR UNDERSTANDING</p><h2>Quick knowledge check</h2></div>
+        <p>Answer all questions and submit to receive your score and explanations.</p>
+      </div>
+      <div class="quiz-shell">
+        <div class="quiz-top"><span>FINANCIAL MANAGEMENT · BBA</span><span id="progressText">0 of 10 answered</span></div>
+        <div class="progress-track"><div id="progressBar"></div></div>
+        <form id="quizForm">
+          <div id="questions"></div>
+          <button type="submit" class="btn primary">Submit answers <span>→</span></button>
+        </form>
+        <div id="quizResult" class="quiz-result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section case-section" id="case">
+      <div class="section-heading">
+        <div><p class="eyebrow">APPLY THE CONCEPTS</p><h2>Business case: A café expansion decision</h2></div>
+        <span class="case-label">GROUP ACTIVITY · 15–20 MIN</span>
+      </div>
+      <div class="case-layout">
+        <div class="case-story">
+          <p class="case-company">CASE: BREW & BEAN CAFÉ</p>
+          <h3>Should the café open a second outlet?</h3>
+          <p>Brew & Bean is a fictional Lucknow-based café. The owner is considering investing ₹8,00,000 in a second outlet. The project is expected to generate annual net cash inflows of ₹2,10,000 for five years. Assume a required return of 10% and no salvage value.</p>
+          <div class="case-data"><div><span>Initial outlay</span><b>₹8,00,000</b></div><div><span>Annual inflow</span><b>₹2,10,000</b></div><div><span>Project life</span><b>5 years</b></div><div><span>Required return</span><b>10%</b></div></div>
+        </div>
+        <div class="case-task">
+          <h3>Your team's task</h3>
+          <ol><li>Calculate the project's NPV.</li><li>Identify two non-financial factors that could affect the decision.</li><li>Recommend whether the owner should proceed, with reasons.</li></ol>
+          <label for="caseAnswer">Write your recommendation</label>
+          <textarea id="caseAnswer" rows="5" placeholder="Our recommendation is..."></textarea>
+          <button class="btn secondary full" id="showGuidance">Reveal discussion prompts</button>
+          <div id="caseGuidance" class="guidance" hidden><b>Discussion prompts</b><ul><li>Does a positive NPV indicate that the project meets the required return?</li><li>Consider location, competition, staffing, customer demand and execution risk.</li><li>What assumptions would you validate before investing?</li></ul><p>There may be more than one defensible recommendation if assumptions and evidence are explained.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ai-section" id="ai">
+      <div class="ai-intro">
+        <p class="eyebrow">AI-ASSISTED LEARNING</p><h2>Ask the Finance Learning Coach</h2>
+        <p>Try a guided question about a finance concept. This demonstration uses prepared learning prompts; it does not send data to an external AI service.</p>
+      </div>
+      <div class="coach">
+        <div class="coach-head"><div class="coach-avatar">AI</div><div><b>Finance Learning Coach</b><span>Guided concept support · Demo mode</span></div><span class="online-dot"></span></div>
+        <div class="coach-body"><div class="coach-message">Hello! Choose a topic or type a question. I can help you understand the basics of financial management.</div><div id="coachReply" class="coach-reply" hidden></div></div>
+        <div class="suggestions"><button data-prompt="Explain NPV in simple language">Explain NPV</button><button data-prompt="What is the time value of money?">Time value of money</button><button data-prompt="Difference between profit and cash flow">Profit vs cash flow</button></div>
+        <form id="coachForm" class="coach-input"><input id="coachQuestion" placeholder="Ask a finance learning question..." aria-label="Ask a finance question"><button type="submit" aria-label="Send question">➤</button></form>
+      </div>
+    </section>
+
+    <section class="section outcomes">
+      <p class="eyebrow">FOR THE FDP PROJECT</p><h2>Learning outcomes and classroom use</h2>
+      <div class="outcome-grid">
+        <div><span>01</span><h3>Conceptual clarity</h3><p>Explain key financial management concepts using examples.</p></div>
+        <div><span>02</span><h3>Analytical ability</h3><p>Apply basic financial tools to structured business problems.</p></div>
+        <div><span>03</span><h3>Decision-making</h3><p>Interpret results and justify a business recommendation.</p></div>
+        <div><span>04</span><h3>Digital learning</h3><p>Use digital resources responsibly and reflect on AI outputs.</p></div>
+      </div>
+      <div class="ethics"><b>Responsible use of AI:</b> AI-generated explanations and examples must be checked by the instructor. Do not enter personal, confidential or identifiable student information into public AI tools. Students should disclose AI assistance and verify calculations independently.</div>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand">AI Finance Learning Hub</div><p>Interactive teaching resource · Financial Management · BBA</p><p class="footer-small">Developed as an educational prototype for faculty development and classroom demonstration.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
