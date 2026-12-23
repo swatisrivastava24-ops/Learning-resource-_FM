@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A faculty learning hub for designing engaging, inclusive and technology-enabled classrooms through innovative teaching methodologies.">
+<title>Creating an Engaging Classroom | Faculty Learning Hub</title>
+<style>
+:root{--navy:#14213d;--blue:#2457c5;--teal:#12a594;--gold:#f2b544;--ink:#202b3c;--muted:#64748b;--paper:#f5f7fb;--white:#fff;--line:#e5eaf2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1140px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy);letter-spacing:-.3px}.brand-mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--teal));display:grid;place-items:center;color:white;font-size:20px}
+nav{display:flex;gap:22px;align-items:center;font-size:14px;font-weight:650;color:#475569}nav a:hover{color:var(--blue)}.nav-cta{background:var(--navy);color:white;padding:10px 16px;border-radius:10px}
+.hero{background:radial-gradient(circle at 85% 20%,#315eaa 0,transparent 28%),linear-gradient(120deg,#101d36,#1d3d70 70%,#176e79);color:white;padding:82px 0 74px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:45px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #ffffff50;background:#ffffff12;border-radius:30px;padding:7px 13px;font-size:12px;font-weight:750;letter-spacing:1.1px;text-transform:uppercase}
+h1{font-size:clamp(38px,5.4vw,64px);line-height:1.06;letter-spacing:-2px;margin:22px 0 18px;max-width:760px}.hero p{font-size:18px;color:#e2eaf8;max-width:650px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:13px 19px;border-radius:11px;font-weight:750;font-size:14px}.btn-primary{background:var(--gold);color:#1c2a42}.btn-ghost{border:1px solid #ffffff80;color:white}.hero-art{background:#ffffff12;border:1px solid #ffffff30;border-radius:24px;padding:24px;box-shadow:0 22px 55px #0002;transform:rotate(2deg)}.art-top{display:flex;justify-content:space-between;color:#dce9ff;font-size:12px;font-weight:700}.art-main{padding:24px 8px 14px;text-align:center}.art-icon{font-size:66px}.art-main h3{font-size:22px;margin:8px 0}.art-main p{font-size:13px;margin:0 auto;color:#dce9ff}.art-pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:22px}.art-pills span{background:#ffffff20;border-radius:20px;padding:6px 10px;font-size:11px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-28px;position:relative}.stat{background:white;border:1px solid var(--line);border-radius:15px;padding:19px 22px;box-shadow:0 8px 28px #15213a0b}.stat strong{display:block;font-size:24px;color:var(--blue)}.stat span{font-size:13px;color:var(--muted)}
+section{padding:72px 0}.section-head{max-width:720px;margin-bottom:30px}.kicker{color:var(--teal);font-size:12px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase}.section-head h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-1.2px;line-height:1.15;color:var(--navy);margin:9px 0 12px}.section-head p{color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-panel{background:white;border:1px solid var(--line);border-radius:20px;padding:28px}.about-panel h3{margin:0 0 10px;color:var(--navy)}.check{display:flex;gap:11px;margin:13px 0;color:#475569}.check b{color:var(--teal)}
+.clo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.clo{background:white;border:1px solid var(--line);border-radius:16px;padding:22px;min-height:190px}.clo-no{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#eaf0ff;color:var(--blue);font-weight:850;font-size:13px}.clo h3{font-size:16px;margin:14px 0 7px;color:var(--navy)}.clo p{font-size:14px;color:var(--muted);margin:0}
+.modules{background:#edf2f8}.module-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.module{background:white;border:1px solid var(--line);border-radius:17px;padding:23px;transition:.2s}.module:hover{transform:translateY(-4px);box-shadow:0 14px 28px #15213a10}.module .emoji{font-size:28px}.module small{color:var(--teal);font-weight:800;letter-spacing:.7px;text-transform:uppercase}.module h3{color:var(--navy);margin:9px 0 8px;font-size:18px}.module p{color:var(--muted);font-size:14px;margin:0 0 14px}.tags{display:flex;gap:7px;flex-wrap:wrap}.tags span{background:#f0f4fa;color:#526178;border-radius:20px;padding:5px 9px;font-size:11px;font-weight:650}
+.method-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.method{background:white;border:1px solid var(--line);border-radius:14px;padding:18px}.method strong{display:block;color:var(--navy);margin:7px 0 4px}.method p{font-size:13px;color:var(--muted);margin:0}.method .emoji{font-size:24px}
+.challenge{background:linear-gradient(120deg,#14213d,#214d83);color:white;border-radius:22px;padding:35px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.challenge h2{font-size:30px;line-height:1.15;margin:0 0 10px}.challenge p{color:#dbe7f8;margin:0;max-width:700px}.challenge .btn{white-space:nowrap;background:var(--gold);color:#17243b}
+.assessment{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.assess{background:white;border:1px solid var(--line);border-radius:15px;padding:22px}.assess h3{margin:8px 0;color:var(--navy);font-size:17px}.assess p{font-size:14px;color:var(--muted);margin:0}
+footer{background:#101b30;color:#d8e1ef;padding:34px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:white}.foot small{color:#9eacc2}
+@media(max-width:850px){nav{gap:12px}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-art{max-width:430px}.clo-grid,.module-grid{grid-template-columns:repeat(2,1fr)}.method-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){.nav{padding:13px 0;align-items:flex-start}.brand{font-size:14px}nav{display:none}.hero{padding:60px 0}.stats{grid-template-columns:1fr;margin-top:16px}.clo-grid,.module-grid,.assessment{grid-template-columns:1fr}.method-grid{grid-template-columns:1fr 1fr}section{padding:54px 0}.challenge{grid-template-columns:1fr;padding:26px}.challenge h2{font-size:25px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="brand-mark">✦</span><span>FACULTY LEARNING HUB</span></a>
+<nav aria-label="Main navigation"><a href="#about">About</a><a href="#clos">CLOs</a><a href="#modules">Modules</a><a href="#methodologies">Methodologies</a><a href="#assessment">Assessment</a></nav>
+<a class="nav-cta" href="#modules">Explore course ↓</a>
+</div></header>
+
+<main id="home">
+<div class="hero"><div class="wrap hero-grid">
+<div><span class="eyebrow">A practical course for educators</span>
+<h1>Creating an<br>Engaging Classroom</h1>
+<p>Move beyond one-way teaching. Discover practical methodologies that make learning active, collaborative, inclusive and meaningful.</p>
+<div class="actions"><a class="btn btn-primary" href="#modules">Start learning&nbsp; →</a><a class="btn btn-ghost" href="#clos">View learning outcomes</a></div>
+</div>
+<div class="hero-art"><div class="art-top"><span>TEACH • ENGAGE • INSPIRE</span><span>✦</span></div><div class="art-main"><div class="art-icon">🎓</div><h3>Make every classroom count.</h3><p>Practical strategies. Active participation. Deeper learning.</p><div class="art-pills"><span>Active learning</span><span>Experiential</span><span>AI-enabled</span><span>Reflective teaching</span></div></div></div>
+</div></div>
+
+<div class="wrap stats">
+<div class="stat"><strong>6</strong><span>Course Learning Outcomes</span></div><div class="stat"><strong>6</strong><span>Learning modules</span></div><div class="stat"><strong>Practice-first</strong><span>Learn, apply, reflect and improve</span></div>
+</div>
+
+<section id="about"><div class="wrap about-grid">
+<div class="section-head"><span class="kicker">Welcome, educators</span><h2>Great teaching is not just about delivering content. It is about creating learning experiences.</h2><p>This course is designed to help teachers understand, select and apply a range of teaching methodologies. Participants will explore how to turn concepts into conversations, activities, challenges and real-world applications.</p></div>
+<div class="about-panel"><h3>What you will practise</h3>
+<div class="check"><b>✓</b><span>Design student-centred and inclusive learning experiences.</span></div>
+<div class="check"><b>✓</b><span>Choose methodologies that match the topic and learning objective.</span></div>
+<div class="check"><b>✓</b><span>Use classroom activities to encourage participation and critical thinking.</span></div>
+<div class="check"><b>✓</b><span>Integrate AI and digital tools with clear pedagogical purpose.</span></div>
+<div class="check"><b>✓</b><span>Assess learning and improve teaching through reflection.</span></div>
+</div></div></section>
+
+<section id="clos"><div class="wrap"><div class="section-head"><span class="kicker">What you will achieve</span><h2>Course Learning Outcomes (CLOs)</h2><p>By the end of this course, participating teachers will be able to:</p></div>
+<div class="clo-grid">
+<article class="clo"><div class="clo-no">CLO 1</div><h3>Understand engaging classrooms</h3><p>Explain the principles of student-centred learning and identify the characteristics of an engaging classroom.</p></article>
+<article class="clo"><div class="clo-no">CLO 2</div><h3>Select teaching methodologies</h3><p>Identify and apply different teaching methodologies appropriate to course content and student needs.</p></article>
+<article class="clo"><div class="clo-no">CLO 3</div><h3>Design active learning</h3><p>Design interactive classroom activities using experiential, collaborative and problem-based learning approaches.</p></article>
+<article class="clo"><div class="clo-no">CLO 4</div><h3>Use AI and digital tools</h3><p>Integrate AI tools and digital technologies to develop innovative teaching-learning resources.</p></article>
+<article class="clo"><div class="clo-no">CLO 5</div><h3>Plan and assess learning</h3><p>Develop lesson plans incorporating active learning, assessment strategies and student engagement techniques.</p></article>
+<article class="clo"><div class="clo-no">CLO 6</div><h3>Reflect and improve</h3><p>Evaluate the effectiveness of teaching methodologies through feedback, reflection and classroom assessment.</p></article>
+</div></div></section>
+
+<section class="modules" id="modules"><div class="wrap"><div class="section-head"><span class="kicker">Your learning pathway</span><h2>Explore the six learning modules</h2><p>Each module can include a short concept note, demonstration, classroom example, activity and reflection task. Add links to your uploaded resources as they are ready.</p></div>
+<div class="module-grid">
+<article class="module"><div class="emoji">🧭</div><small>Module 01</small><h3>Understanding the Engaging Classroom</h3><p>Student-centred learning, active learning, classroom engagement and the changing role of teachers.</p><div class="tags"><span>Engagement</span><span>Student-centred</span></div></article>
+<article class="module"><div class="emoji">💬</div><small>Module 02</small><h3>Interactive Teaching Methodologies</h3><p>Flipped classroom, think-pair-share, group discussion, brainstorming, role play and peer learning.</p><div class="tags"><span>Discussion</span><span>Collaboration</span></div></article>
+<article class="module"><div class="emoji">🧩</div><small>Module 03</small><h3>Experiential and Application-Based Learning</h3><p>Case-based, project-based and problem-based learning, simulations and gamification.</p><div class="tags"><span>Real-world cases</span><span>Learning by doing</span></div></article>
+<article class="module"><div class="emoji">🤖</div><small>Module 04</small><h3>AI and Technology-Enabled Teaching</h3><p>Generative AI, digital quizzes, interactive presentations, AI-generated resources and multimedia.</p><div class="tags"><span>Generative AI</span><span>Digital tools</span></div></article>
+<article class="module"><div class="emoji">🎯</div><small>Module 05</small><h3>Assessment for Active Learning</h3><p>Formative assessment, quizzes, classroom response techniques, rubrics and constructive feedback.</p><div class="tags"><span>Feedback</span><span>Assessment</span></div></article>
+<article class="module"><div class="emoji">📝</div><small>Module 06</small><h3>Designing Your Own Engaging Classroom</h3><p>Lesson-plan development, microteaching, peer feedback and reflective teaching.</p><div class="tags"><span>Microteaching</span><span>Reflection</span></div></article>
+</div></div></section>
+
+<section id="methodologies"><div class="wrap"><div class="section-head"><span class="kicker">Teaching methodology toolkit</span><h2>A strategy for every learning moment</h2><p>Choose the approach based on what learners should know, do or demonstrate—not simply because a tool is new.</p></div>
+<div class="method-grid">
+<div class="method"><div class="emoji">🔄</div><strong>Flipped Classroom</strong><p>Move initial content exposure outside class; use class time for application.</p></div>
+<div class="method"><div class="emoji">🤝</div><strong>Think–Pair–Share</strong><p>Give learners time to think, discuss with a peer and share ideas.</p></div>
+<div class="method"><div class="emoji">📚</div><strong>Case-Based Learning</strong><p>Use realistic situations to develop analysis and decision-making.</p></div>
+<div class="method"><div class="emoji">🔍</div><strong>Problem-Based Learning</strong><p>Start with a meaningful problem and guide learners towards solutions.</p></div>
+<div class="method"><div class="emoji">🛠️</div><strong>Project-Based Learning</strong><p>Build knowledge through a sustained project and tangible output.</p></div>
+<div class="method"><div class="emoji">🎭</div><strong>Role Play & Simulation</strong><p>Practise decisions, communication and professional situations.</p></div>
+<div class="method"><div class="emoji">🎮</div><strong>Gamification</strong><p>Use challenges, points and progress to motivate participation.</p></div>
+<div class="method"><div class="emoji">🗣️</div><strong>Peer Instruction</strong><p>Let learners explain, question and strengthen one another's understanding.</p></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="challenge"><div><span class="kicker" style="color:#f6c65d">Put learning into practice</span><h2>The 20-Minute Engaging Classroom Challenge</h2><p>Design a short teaching session using at least one active learning methodology. Include a clear learning objective, a student activity, a quick assessment and a reflection on what worked.</p></div><a class="btn" href="#assessment">View assessment plan&nbsp; →</a></div></div></section>
+
+<section id="assessment"><div class="wrap"><div class="section-head"><span class="kicker">Demonstrate your learning</span><h2>Learn. Apply. Reflect. Improve.</h2><p>Suggested evidence of learning for participants.</p></div>
+<div class="assessment">
+<article class="assess"><div class="emoji">📋</div><h3>Lesson Plan</h3><p>Create a lesson plan that maps learning objectives to suitable teaching methods and assessment.</p></article>
+<article class="assess"><div class="emoji">🎤</div><h3>Microteaching</h3><p>Facilitate a 20-minute engaging classroom session and demonstrate active student participation.</p></article>
+<article class="assess"><div class="emoji">💡</div><h3>Reflection & Peer Feedback</h3><p>Collect feedback, reflect on the session and identify one improvement for future teaching.</p></article>
+</div></div></section>
+</main>
+
+<footer><div class="wrap foot"><div><strong>Creating an Engaging Classroom</strong><br><small>Faculty Learning Hub · Teaching with purpose, learning with participation.</small></div><small>Developed and Curated by Dr. Swati Srivastava<br>Faculty Development · Teaching-Learning Resource</small></div></footer>
+</body>
+</html>
