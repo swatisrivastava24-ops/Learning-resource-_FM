@@ -1,0 +1,30 @@
+FINANCIAL MANAGEMENT — UNIT 3
+CAPITAL BUDGETING
+BBA | Undergraduate learning notes
+
+1. Meaning
+Capital budgeting is the process of evaluating long-term investment proposals, such as new equipment, expansion or a new business outlet.
+
+2. Net Present Value (NPV)
+NPV = Present value of expected future cash inflows − Initial investment.
+Decision guide: accept financially when NPV is positive, subject to risk, constraints and reliable assumptions. A negative NPV indicates the project does not meet the stated required return under the model assumptions.
+
+3. Payback period
+For equal annual cash inflows: Payback Period = Initial Investment ÷ Annual Cash Inflow.
+For unequal cash flows, add cash inflows period by period until the initial outlay is recovered. Simple payback ignores the time value of money and cash flows after recovery.
+
+4. Return on Investment (ROI)
+ROI = (Net Gain ÷ Cost of Investment) × 100.
+State clearly how net gain and the measurement period are defined. ROI does not by itself account for the timing of cash flows.
+
+5. Other considerations
+Estimate incremental cash flows, project life, discount rate, taxes, working capital, salvage value and risk. Consider demand, competition, staffing, regulation and implementation capacity.
+
+WORKED EXAMPLE
+Initial investment = ₹2,00,000; equal annual cash inflow = ₹60,000.
+Simple payback = ₹2,00,000 ÷ ₹60,000 = 3.33 years (approximately), assuming cash inflows occur evenly for this simplified illustration.
+
+CHECK YOUR UNDERSTANDING
+1. What does a positive NPV indicate?
+2. State one limitation of the simple payback method.
+3. Why should non-financial factors also be considered?

@@ -1,83 +1,41 @@
-# AI Finance Learning Hub (BBA)
+# AI Finance Learning Hub — GitHub Pages
 
-A responsive, browser-based interactive learning resource for Financial Management. It is designed as an educational prototype for a faculty-development project and classroom demonstration.
+A responsive, premium university-style Financial Management learning resource for BBA students, curated by **Dr. Swati Srivastava**.
 
-## Features
-- Four learning units: Introduction to Financial Management, Time Value of Money, Capital Budgeting, and Financial Statement Analysis.
-- Interactive NPV, ROI and simple payback calculators.
-- Ten-question formative quiz with score and explanations.
-- Applied case study: fictional café expansion decision.
-- Finance Learning Coach demonstration with prepared, rule-based responses.
-- Responsive layout for desktop, tablet and mobile.
+## Included
+- Four learning units with downloadable plain-text study notes
+- NPV, ROI and Payback Period calculators
+- Ten-question assessment with score and answer explanations
+- Fictional Brew & Bean café case study and worksheet
+- Finance Learning Coach in clearly labelled demo mode (prepared explanations; no external AI connection)
+- Browser-local student progress tracking
+- Completion certificate that can be printed or saved as PDF after all four units are marked complete and the quiz score is at least 70%
+- Responsive layout for mobile and desktop
 
-## Important note about the AI demonstration
-The Finance Learning Coach in this starter project is a **prepared-response demonstration**, not a live generative-AI integration. It does not send student questions or data to an AI provider. This makes the project safe to publish as a static GitHub Pages site without exposing an API key.
+## Files
+- `index.html` — page structure and content
+- `styles.css` — visual design and responsive styling
+- `app.js` — calculators, quiz, local progress, coach and certificate behaviour
+- `notes/` — downloadable study notes and case worksheet
 
-For a later live AI version, connect a server-side backend or approved institutional AI gateway. Never place an AI provider secret/API key in `script.js`, HTML, or any public GitHub repository.
+## Deploy to your existing repository
+Repository: `swatisrivastava24-ops/Learning-resource-_FM`
 
-## Run locally
-1. Download and unzip the project.
-2. Open the `ai-finance-learning-hub` folder.
-3. Double-click `index.html` to open it in a modern browser.
+1. Download and extract the ZIP package.
+2. Open your repository on GitHub and select the `main` branch (or the branch currently used by GitHub Pages).
+3. Back up your existing files before replacing anything.
+4. Upload the contents of this package to the repository's publishing root. Keep the folder structure, especially the `notes/` folder. Do not upload the outer ZIP file as the website.
+5. Commit the changes to the publishing branch.
+6. In **Settings → Pages**, confirm the publishing source. If the site currently publishes from `main` and `/ (root)`, keep that setting. If it uses GitHub Actions, retain the existing workflow and ensure the published artifact contains these files.
+7. Open the **Actions** tab (if using Actions) and wait for the Pages deployment to complete.
+8. Visit `https://swatisrivastava24-ops.github.io/Learning-resource-_FM/` and hard-refresh the browser.
 
-No package installation or build step is required.
+## Important notes
+- GitHub Pages serves a public website. Do not add private student records, passwords, API keys or confidential information to this repository.
+- Student progress is saved only in the same browser/device using local storage. It is not synced across devices and is not visible to the instructor.
+- The Coach is a prepared-response demonstration, not a live generative AI integration. A live AI service would require a secure backend; never put a secret API key in public JavaScript.
+- The certificate is a locally generated learning-completion acknowledgement, not an accredited university certificate.
+- The study notes are introductory learning aids. Align them with the prescribed syllabus, textbook and instructor guidance before formal assessment.
 
-## Publish using GitHub Pages
-1. Sign in to GitHub and create a new **public** repository, for example `ai-finance-learning-hub`.
-2. Keep the repository name simple. Do not upload student personal data, confidential university material, or private API keys.
-3. Upload `index.html`, `styles.css`, `script.js`, and this `README.md` to the repository's root (top-level) folder.
-4. Open the repository's **Settings**.
-5. Select **Pages** from the left menu.
-6. Under **Build and deployment**, choose **Deploy from a branch**.
-7. Select branch `main` and folder `/ (root)`, then click **Save**.
-8. Wait for GitHub Pages to publish. The Pages screen will show the website URL, usually `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`.
-9. Open that URL on a phone and laptop and test all sections.
-
-GitHub's Pages interface can change. If the menu labels differ, consult the official guide: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
-
-## Suggested FDP demonstration (8–10 minutes)
-1. Introduce the learning problem: students need to connect finance concepts with decisions.
-2. Open a learning unit and explain one concept.
-3. Change the NPV calculator inputs and discuss how the discount rate affects project value.
-4. Attempt two or three quiz questions and review the feedback.
-5. Present the Brew & Bean case and ask groups to recommend an investment decision.
-6. Show the Finance Learning Coach and clearly explain that the current version is a safe prepared-response prototype.
-7. Explain how you would evaluate student learning before and after using the resource.
-
-## Suggested classroom implementation and evaluation
-- **Before the activity:** conduct a short diagnostic quiz.
-- **During the activity:** use the lesson cards, calculator and case study in pairs or groups.
-- **After the activity:** repeat a parallel quiz and collect student feedback.
-- Compare pre- and post-activity scores. Report the number of participants and method transparently; do not claim improvement unless the data support it.
-
-### Example learning outcomes
-By the end of the learning activity, students should be able to:
-1. Explain the investment, financing and dividend decisions.
-2. Calculate and interpret basic NPV, ROI and payback results.
-3. Distinguish accounting profit from cash flow.
-4. Use financial evidence to justify a business recommendation.
-5. Critically review AI-assisted explanations.
-
-## Academic and ethical safeguards
-- The case company and case figures are fictional and intended for teaching.
-- Calculator results depend on stated assumptions and are not investment advice.
-- Check AI-assisted content and calculations before classroom use.
-- Ask students to disclose AI assistance and verify important claims.
-- Do not upload identifiable student data to public AI services.
-- Provide an accessible alternative for students who cannot use a device.
-
-## Project structure
-```text
-ai-finance-learning-hub/
-├── index.html
-├── styles.css
-├── script.js
-└── README.md
-```
-
-## Possible next enhancements
-- Add a faculty-editable question bank.
-- Add a downloadable lesson handout.
-- Add a server-side live AI tutor using an approved AI service.
-- Add anonymous pre-test/post-test data collection with informed consent.
-- Add accessibility review and bilingual English-Hindi content.
+## Local preview
+Open `index.html` in a modern browser. For best results, use a simple local web server or GitHub Pages preview so relative downloads behave consistently.

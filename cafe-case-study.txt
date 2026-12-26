@@ -1,0 +1,20 @@
+BUSINESS CASE WORKSHEET
+BREW & BEAN CAFÉ — SHOULD IT OPEN A SECOND OUTLET?
+
+Scenario
+Brew & Bean is a fictional Lucknow-based café. The owner is considering investing ₹8,00,000 in a second outlet. Expected annual net cash inflows are ₹2,10,000 for five years. Required return is 10%. Assume no salvage value and equal year-end cash inflows.
+
+Team tasks
+1. Calculate the simple payback period.
+2. Calculate NPV using a 10% discount rate.
+3. Identify two non-financial factors that could affect the decision.
+4. Recommend whether the owner should proceed, with reasons and assumptions.
+
+Discussion prompts
+• Does a positive NPV indicate that the project meets the required return?
+• Consider location, competition, staffing, customer demand and execution risk.
+• What assumptions would you validate before investing?
+• What could happen if actual cash inflows are lower than forecast?
+
+Facilitator note
+This is a fictional teaching case. Accept more than one defensible recommendation when students explain their assumptions and evidence. The NPV should be calculated using the stated cash-flow timing and discount rate.

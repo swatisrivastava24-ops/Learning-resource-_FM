@@ -1,0 +1,34 @@
+FINANCIAL MANAGEMENT — UNIT 4
+FINANCIAL STATEMENT ANALYSIS
+BBA | Undergraduate learning notes
+
+1. Purpose
+Financial statement analysis helps users assess profitability, liquidity, solvency and operating efficiency. Compare results over time and, where appropriate, with relevant industry benchmarks.
+
+2. Main financial statements
+• Balance Sheet: assets, liabilities and equity at a particular date.
+• Income Statement: income, expenses and profit over a period.
+• Cash Flow Statement: cash flows from operating, investing and financing activities.
+
+3. Liquidity ratios
+Current Ratio = Current Assets ÷ Current Liabilities.
+Quick Ratio = (Current Assets − Inventory − Prepaid Expenses) ÷ Current Liabilities.
+These ratios provide indicators of short-term payment capacity; interpretation depends on asset quality and industry context.
+
+4. Profitability ratios
+Net Profit Margin = Net Profit ÷ Revenue × 100.
+Return on Assets (ROA) = Net Profit ÷ Average Total Assets × 100 (check the convention used in your course).
+Return on Equity (ROE) = Net Profit ÷ Average Shareholders' Equity × 100.
+
+5. Activity / turnover ratios
+Inventory Turnover = Cost of Goods Sold ÷ Average Inventory.
+Receivables Turnover = Net Credit Sales ÷ Average Trade Receivables.
+Higher or lower values are not automatically better; consider business model and sector norms.
+
+6. Solvency
+Debt-Equity Ratio commonly compares total debt with shareholders' equity. Check the exact definition required by your syllabus or reporting framework.
+
+CHECK YOUR UNDERSTANDING
+1. What does a current ratio measure?
+2. Distinguish liquidity from profitability.
+3. Why should ratios be compared with prior periods or industry benchmarks?
