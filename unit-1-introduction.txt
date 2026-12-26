@@ -1,31 +1,49 @@
-FINANCIAL MANAGEMENT — UNIT 1
-INTRODUCTION TO FINANCIAL MANAGEMENT
-BBA | Undergraduate learning notes
+FINANCE LEARNING HUB
+UNIT 1: INTRODUCTION TO FINANCIAL MANAGEMENT
+BBA – Financial Management | Curated by Dr. Swati Srivastava
 
-1. Meaning
-Financial management is concerned with planning, raising, allocating and controlling the funds of an organisation. It aims to use financial resources effectively while balancing risk, return, liquidity and long-term sustainability.
+1. MEANING
+Financial management is the planning, organising, directing and controlling of the financial activities of an organisation. It deals with acquiring funds, using them efficiently and monitoring financial performance.
 
-2. Common objectives
-• Wealth maximisation: creating long-term value for owners, subject to law and ethical responsibilities.
-• Profitability: earning adequate returns from business operations.
-• Liquidity: maintaining the ability to meet short-term obligations.
-• Financial stability: maintaining a sustainable mix of debt and equity.
+2. MAIN OBJECTIVE
+A widely accepted modern objective is the maximisation of shareholders' wealth over the long term. This involves making sound investment, financing and dividend decisions while considering risk, ethical responsibilities and legal requirements. Profit is important, but wealth maximisation also considers the timing and risk of returns.
 
-3. Major decisions
-• Investment decision: selecting assets and projects in which funds should be invested.
-• Financing decision: deciding the sources and mix of debt and equity.
-• Dividend decision: deciding how much profit to distribute and how much to retain.
-• Working-capital decision: managing current assets and current liabilities.
+3. SCOPE AND KEY DECISIONS
+A. Investment decision: Where should the business invest its funds? Examples include buying machinery, opening a new branch or investing in technology.
+B. Financing decision: From where should the business obtain funds? Sources may include equity shares, retained earnings, bank loans, debentures and other borrowings.
+C. Dividend decision: How much profit should be distributed to shareholders and how much should be retained for future growth?
+D. Working-capital decision: How should short-term assets and liabilities be managed so that the business can meet day-to-day obligations?
 
-4. Role of a finance manager
-Forecast financial needs, evaluate projects, arrange finance, manage cash, monitor performance, assess risk and support strategic decisions.
+4. FUNCTIONS OF A FINANCE MANAGER
+• Estimate financial requirements and prepare budgets.
+• Evaluate long-term investment proposals.
+• Select an appropriate mix of debt and equity.
+• Manage cash, inventory, receivables and payables.
+• Monitor costs, financial performance and financial risks.
+• Support compliance, reporting and responsible financial governance.
 
-5. Sources of finance
-Internal sources include retained earnings and sale of surplus assets. External sources may include equity, preference shares, debentures, bank loans and trade credit. Suitability depends on cost, risk, control and repayment obligations.
+5. SOURCES OF FINANCE
+Internal sources: retained earnings and funds released through efficient operations or asset management.
+External sources: equity shares, preference shares, term loans, debentures, trade credit and other institutional finance.
+Short-term finance generally supports working capital; long-term finance generally supports long-lived assets and expansion.
 
-CHECK YOUR UNDERSTANDING
-1. Distinguish investment and financing decisions.
-2. Why can a profitable firm still experience liquidity problems?
-3. Give two examples of working-capital decisions.
+6. IMPORTANT TERMS
+Capital structure: the mix of long-term debt and owners' equity used to finance a business.
+Cost of capital: the required return expected by providers of finance; it is also used as a benchmark in investment appraisal.
+Liquidity: the ability to meet short-term payment obligations.
+Risk-return trade-off: higher expected returns are often associated with higher risk.
 
-Classroom activity: Ask students to identify the financial decisions involved in opening a small café.
+7. ILLUSTRATION
+A Lucknow-based café plans to open a second outlet. The decision to buy kitchen equipment is an investment decision; choosing between a bank loan and additional owner capital is a financing decision; deciding how much profit to retain for expansion is a dividend/retention decision; and managing cash, suppliers and inventory is a working-capital decision.
+
+8. QUICK REVISION
+1. State the modern objective of financial management.
+2. Differentiate investment and financing decisions.
+3. Give two internal and two external sources of finance.
+4. Why is working-capital management important?
+5. Explain the role of a finance manager.
+
+KEY TAKEAWAY
+Financial management connects the raising of funds with their effective use. Good decisions balance return, risk, liquidity and long-term organisational value.
+
+Note: These are introductory learning notes. Follow the prescribed syllabus and textbook for formal examinations.

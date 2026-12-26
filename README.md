@@ -3,7 +3,7 @@
 A responsive, premium university-style Financial Management learning resource for BBA students, curated by **Dr. Swati Srivastava**.
 
 ## Included
-- Four learning units with downloadable plain-text study notes
+- Four learning units with expandable on-page study notes and downloadable detailed plain-text notes
 - NPV, ROI and Payback Period calculators
 - Ten-question assessment with score and answer explanations
 - Fictional Brew & Bean café case study and worksheet
@@ -16,7 +16,7 @@ A responsive, premium university-style Financial Management learning resource fo
 - `index.html` — page structure and content
 - `styles.css` — visual design and responsive styling
 - `app.js` — calculators, quiz, local progress, coach and certificate behaviour
-- `notes/` — downloadable study notes and case worksheet
+- `notes/` — four detailed unit notes and the café case worksheet
 
 ## Deploy to your existing repository
 Repository: `swatisrivastava24-ops/Learning-resource-_FM`

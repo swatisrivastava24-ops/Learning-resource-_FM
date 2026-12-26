@@ -1,20 +1,25 @@
-BUSINESS CASE WORKSHEET
-BREW & BEAN CAFÉ — SHOULD IT OPEN A SECOND OUTLET?
+FINANCE LEARNING HUB
+Brew & Bean Café Expansion – Student Worksheet
 
-Scenario
-Brew & Bean is a fictional Lucknow-based café. The owner is considering investing ₹8,00,000 in a second outlet. Expected annual net cash inflows are ₹2,10,000 for five years. Required return is 10%. Assume no salvage value and equal year-end cash inflows.
+Case facts
+Initial investment: ₹8,00,000
+Annual net cash inflow: ₹2,10,000
+Project life: 5 years
+Required return: 10%
+Salvage value: Nil
 
-Team tasks
+Tasks
 1. Calculate the simple payback period.
-2. Calculate NPV using a 10% discount rate.
-3. Identify two non-financial factors that could affect the decision.
-4. Recommend whether the owner should proceed, with reasons and assumptions.
+2. Calculate the present value of each annual cash inflow and the NPV.
+3. State what the NPV result suggests at the 10% required return.
+4. Identify at least two non-financial factors that could affect the decision.
+5. Give a recommendation and state the assumptions behind it.
 
 Discussion prompts
-• Does a positive NPV indicate that the project meets the required return?
-• Consider location, competition, staffing, customer demand and execution risk.
-• What assumptions would you validate before investing?
-• What could happen if actual cash inflows are lower than forecast?
+• Is forecast demand realistic for the proposed location?
+• How might competition, staffing, supplier costs and rent affect cash flows?
+• What could happen if actual inflows are lower than forecast?
+• What additional information should the owner collect before investing?
 
-Facilitator note
-This is a fictional teaching case. Accept more than one defensible recommendation when students explain their assumptions and evidence. The NPV should be calculated using the stated cash-flow timing and discount rate.
+Learning note
+This is a fictional teaching case. It is designed for classroom discussion and does not represent an actual business or investment recommendation.

@@ -1,28 +1,68 @@
-FINANCIAL MANAGEMENT — UNIT 2
-TIME VALUE OF MONEY
-BBA | Undergraduate learning notes
+FINANCE LEARNING HUB
+UNIT 2: TIME VALUE OF MONEY
+BBA – Financial Management | Curated by Dr. Swati Srivastava
 
-1. Meaning
-The time value of money recognises that money available today can be invested to earn a return. Therefore, a rupee today is generally worth more than a rupee received in the future.
+1. MEANING
+The time value of money (TVM) is the principle that money available today is generally worth more than the same amount received in the future. Money today can be invested to earn a return, while future receipts involve waiting and uncertainty.
 
-2. Future value and compounding
-Future Value = Present Value × (1 + r)^n
-Where r = rate per period and n = number of periods.
-Example: ₹10,000 invested for 2 years at 10% annually becomes ₹10,000 × (1.10)^2 = ₹12,100.
+2. WHY MONEY HAS A TIME VALUE
+• Earning capacity: money can earn interest or investment returns.
+• Inflation: rising prices can reduce purchasing power.
+• Risk and uncertainty: a future payment may be delayed or not received.
+• Preference for present consumption: people may prefer funds now rather than later.
 
-3. Present value and discounting
-Present Value = Future Value ÷ (1 + r)^n
-Example: Present value of ₹12,100 due after 2 years at 10% = ₹12,100 ÷ (1.10)^2 = ₹10,000.
+3. COMPOUNDING – FUTURE VALUE
+Compounding moves a present amount forward in time by adding interest and then earning interest on the accumulated balance.
+Formula: FV = PV × (1 + r)^n
+Where FV = future value, PV = present value, r = interest rate per period (decimal), and n = number of periods.
 
-4. Annuity
-An annuity is a series of equal payments made at regular intervals. Examples include equal annual loan instalments and recurring deposits. Ordinary annuity payments occur at the end of each period.
+Example: Invest ₹10,000 for 2 years at 10% per year, compounded annually.
+FV = 10,000 × (1.10)^2 = ₹12,100.
+Year 1 balance = ₹11,000; Year 2 balance = ₹12,100.
 
-5. Factors affecting time value
-Interest/discount rate, number of periods, compounding frequency, inflation and risk.
+4. DISCOUNTING – PRESENT VALUE
+Discounting brings a future amount back to its value today.
+Formula: PV = FV ÷ (1 + r)^n
 
-CHECK YOUR UNDERSTANDING
-1. Calculate the future value of ₹5,000 for 3 years at 8% annually.
-2. Why is discounting used in capital budgeting?
-3. Explain the difference between compounding and discounting.
+Example: Receive ₹12,100 after 2 years. If the discount rate is 10%:
+PV = 12,100 ÷ (1.10)^2 = ₹10,000.
 
-Classroom activity: Compare receiving ₹10,000 today with receiving ₹10,000 two years from now. Ask students to state assumptions.
+5. SIMPLE INTEREST AND COMPOUND INTEREST
+Simple interest is calculated only on the original principal.
+SI = P × r × n
+Amount under simple interest = P + SI.
+Compound interest is calculated on the principal plus accumulated interest. For annual compounding:
+FV = P(1+r)^n.
+For the same positive rate and period longer than one year, compound interest generally produces a higher amount than simple interest.
+
+6. ANNUITIES
+An annuity is a series of equal payments made at regular intervals.
+Ordinary annuity: payments occur at the end of each period.
+Annuity due: payments occur at the beginning of each period.
+Present value of an ordinary annuity:
+PV = PMT × [1 − (1+r)^(-n)] ÷ r
+Future value of an ordinary annuity:
+FV = PMT × [(1+r)^n − 1] ÷ r
+Here PMT is the equal periodic payment. These formulas assume a constant rate and regular payment intervals.
+
+7. PRACTICAL APPLICATIONS
+TVM is used in bank deposits, education loans, home loans, retirement planning, bond valuation and capital-budgeting decisions. The rate and period must use the same time unit: for example, a monthly rate with the number of months.
+
+8. COMMON ERRORS TO AVOID
+• Entering 10 instead of 0.10 when the formula requires a decimal rate.
+• Mixing annual interest with monthly periods.
+• Confusing present value with future value.
+• Forgetting that the number of compounding periods affects the result.
+• Using a formula without checking whether payments occur at the beginning or end of each period.
+
+9. QUICK REVISION
+1. Define time value of money.
+2. Distinguish compounding from discounting.
+3. Calculate the future value of ₹5,000 for 3 years at 8% annually.
+4. What is an annuity?
+5. Mention two practical applications of TVM.
+
+KEY TAKEAWAY
+Compounding moves money forward; discounting moves money backward. Always match the rate per period with the number of periods.
+
+Note: Calculations are illustrative and assume the stated rate and timing conventions.

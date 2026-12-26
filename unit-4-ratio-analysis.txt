@@ -1,34 +1,68 @@
-FINANCIAL MANAGEMENT — UNIT 4
-FINANCIAL STATEMENT ANALYSIS
-BBA | Undergraduate learning notes
+FINANCE LEARNING HUB
+UNIT 4: FINANCIAL STATEMENT ANALYSIS
+BBA – Financial Management | Curated by Dr. Swati Srivastava
 
-1. Purpose
-Financial statement analysis helps users assess profitability, liquidity, solvency and operating efficiency. Compare results over time and, where appropriate, with relevant industry benchmarks.
+1. MEANING AND PURPOSE
+Financial statement analysis examines accounting information to understand an organisation's profitability, liquidity, solvency and operating efficiency. It supports managers, investors, lenders and other stakeholders in making informed decisions.
 
-2. Main financial statements
-• Balance Sheet: assets, liabilities and equity at a particular date.
-• Income Statement: income, expenses and profit over a period.
-• Cash Flow Statement: cash flows from operating, investing and financing activities.
+2. MAIN FINANCIAL STATEMENTS
+Income Statement (Statement of Profit and Loss): reports income, expenses and profit or loss over a period.
+Balance Sheet (Statement of Financial Position): reports assets, liabilities and equity at a particular date.
+Cash Flow Statement: classifies cash movements into operating, investing and financing activities.
+Notes to accounts provide additional explanations and accounting details.
 
-3. Liquidity ratios
+3. BASIC ACCOUNTING RELATIONSHIP
+Assets = Liabilities + Equity.
+Assets are resources controlled by the business. Liabilities are obligations. Equity represents the residual interest of owners after liabilities are deducted from assets.
+
+4. RATIO ANALYSIS
+A ratio relates one financial figure to another. Ratios are most useful when compared over time, with budgets, or with relevant industry benchmarks. Definitions and accounting classifications should be applied consistently.
+
+A. LIQUIDITY RATIOS
 Current Ratio = Current Assets ÷ Current Liabilities.
+Example: Current assets ₹4,00,000 and current liabilities ₹2,00,000.
+Current ratio = 4,00,000 ÷ 2,00,000 = 2:1.
+It indicates the broad ability to meet short-term obligations. A very high ratio is not automatically ideal; it may reflect idle cash or slow-moving inventory.
+
 Quick Ratio = (Current Assets − Inventory − Prepaid Expenses) ÷ Current Liabilities.
-These ratios provide indicators of short-term payment capacity; interpretation depends on asset quality and industry context.
+It focuses on assets that are generally more readily available to meet short-term liabilities.
 
-4. Profitability ratios
-Net Profit Margin = Net Profit ÷ Revenue × 100.
-Return on Assets (ROA) = Net Profit ÷ Average Total Assets × 100 (check the convention used in your course).
-Return on Equity (ROE) = Net Profit ÷ Average Shareholders' Equity × 100.
+B. PROFITABILITY RATIOS
+Gross Profit Ratio = (Gross Profit ÷ Revenue from Operations) × 100.
+Net Profit Margin = (Net Profit ÷ Revenue from Operations) × 100.
+Return on Capital Employed (ROCE) = (EBIT ÷ Capital Employed) × 100.
+These ratios assess profit earned relative to sales or capital. Comparisons should consider industry, accounting policies and one-off items.
 
-5. Activity / turnover ratios
-Inventory Turnover = Cost of Goods Sold ÷ Average Inventory.
-Receivables Turnover = Net Credit Sales ÷ Average Trade Receivables.
-Higher or lower values are not automatically better; consider business model and sector norms.
+C. SOLVENCY / LEVERAGE RATIOS
+Debt-Equity Ratio = (Debt ÷ Shareholders' Equity), using a clearly stated definition of debt.
+It indicates the relative use of borrowed funds and owners' funds. Higher leverage can increase financial risk, although interpretation depends on business stability and industry.
 
-6. Solvency
-Debt-Equity Ratio commonly compares total debt with shareholders' equity. Check the exact definition required by your syllabus or reporting framework.
+D. ACTIVITY / TURNOVER RATIOS
+Inventory Turnover Ratio = Cost of Goods Sold ÷ Average Inventory.
+Trade Receivables Turnover Ratio = Net Credit Sales ÷ Average Trade Receivables.
+These ratios help assess how efficiently inventory is managed and how quickly credit customers pay. Use average balances where opening and closing figures are available.
 
-CHECK YOUR UNDERSTANDING
-1. What does a current ratio measure?
-2. Distinguish liquidity from profitability.
-3. Why should ratios be compared with prior periods or industry benchmarks?
+5. HOW TO INTERPRET RATIOS
+• Compare at least two periods to identify trends.
+• Compare with similar businesses, not unrelated industries.
+• Check the quality and timing of the underlying figures.
+• Consider seasonality, inflation and accounting-policy differences.
+• Use more than one ratio; no single ratio tells the complete story.
+
+6. MINI CASE
+A retailer has current assets of ₹6,00,000, including inventory of ₹2,00,000, and current liabilities of ₹3,00,000.
+Current ratio = 6,00,000 ÷ 3,00,000 = 2:1.
+Quick ratio = (6,00,000 − 2,00,000) ÷ 3,00,000 = 1.33:1, assuming no prepaid expenses.
+Discuss why the quick ratio is lower and what this may indicate about reliance on inventory.
+
+7. QUICK REVISION
+1. Which statement shows financial position on a particular date?
+2. Calculate the current ratio if current assets are ₹5,00,000 and current liabilities are ₹2,50,000.
+3. Name two profitability ratios.
+4. What does the debt-equity ratio indicate?
+5. Why should ratios be compared with industry benchmarks?
+
+KEY TAKEAWAY
+Financial statement analysis turns accounting figures into useful insights. Ratios should be interpreted together and in context.
+
+Note: Ratio formulas can vary by textbook and reporting framework. Use the definitions prescribed in your course.
